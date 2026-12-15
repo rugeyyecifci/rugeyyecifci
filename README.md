@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://rugeyyecifci.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="36"></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/rugeyye-%C3%A7ifci-2385902ba"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
   &nbsp;
   <a href="https://github.com/rugeyyecifci/whatthedress"><img src="assets/btn-whatthedress.svg" alt="What the Dress" height="36"></a>
