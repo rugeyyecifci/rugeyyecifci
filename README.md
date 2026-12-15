@@ -8,17 +8,17 @@
   <a href="https://github.com/rugeyyecifci/whatthedress"><img src="assets/btn-whatthedress.svg" alt="What the Dress" height="36"></a>
 </p>
 
-## 🎀 Hi, I'm Rugeyye
+## Hi, I'm Rugeyye
 
 I'm a 4th-year Computer Engineering student at Trakya University, working towards a career in **data engineering and analytics**. I also love building pretty, useful apps.
 
 - 💼 Former Software Development Intern at **İşNet** and Computer Engineering Intern at **Silikon Akademi**
 - ☁️ Passed **AWS Certified Cloud Practitioner**, next up is **Microsoft PL-300** (Power BI)
-- 🌷 Board member of the **AWS Cloud Club**
+- 👩‍💻 Board member of the **AWS Cloud Club**
 
-<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-## 🌸 What I work with
+## What I work with
 
 <p>
   <img src="assets/python.svg" alt="Python" height="32">
@@ -34,9 +34,9 @@ I'm a 4th-year Computer Engineering student at Trakya University, working toward
   <img src="assets/git.svg" alt="Git" height="32">
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-## 💕 My projects
+## My projects
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ I'm a 4th-year Computer Engineering student at Trakya University, working toward
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/rugeyyecifci/secure-lan-messenger">💌 Secure LAN Messenger</a></h3>
+<h3><a href="https://github.com/rugeyyecifci/secure-lan-messenger">💬 Secure LAN Messenger</a></h3>
 <p>Encrypted messaging over a local network with socket programming. Team project.</p>
 <p><sub><b>Flutter · Dart</b></sub></p>
 </td>
@@ -77,6 +77,6 @@ I'm a 4th-year Computer Engineering student at Trakya University, working toward
 </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" width="70%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<p align="center"><sub>Thanks for stopping by 🩷</sub></p>
+<p align="center"><sub>Thanks for stopping by ❤️</sub></p>
